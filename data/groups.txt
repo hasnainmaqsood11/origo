@@ -1,0 +1,28 @@
+face|Face|چہرہ|head
+jaw|Chewing muscles|چبانے کے عضلات|head
+eye|Eye|آنکھ|head
+throat|Tongue and throat|زبان اور حلق|head
+larynx|Larynx|حنجرہ|head
+neck-front|Front of the neck|گردن کا اگلا حصہ|neck
+neck-deep|Deep neck|گردن کے گہرے عضلات|neck
+suboccipital|Below the skull|کھوپڑی کے نیچے|neck
+back-superficial|Outer back|پیٹھ کی بیرونی تہہ|trunk
+back-deep|Deep back|پیٹھ کی گہری تہہ|trunk
+chest|Chest|سینہ|trunk
+thorax-wall|Breathing muscles|سانس کے عضلات|trunk
+abdomen|Abdomen|پیٹ|trunk
+pelvic-floor|Pelvic floor|پیڑو کا فرش|trunk
+shoulder|Shoulder|کندھا|arm
+arm|Upper arm|بازو|arm
+forearm-front|Front of the forearm|کلائی سے کہنی تک، اگلا حصہ|arm
+forearm-back|Back of the forearm|کلائی سے کہنی تک، پچھلا حصہ|arm
+hand|Hand|ہاتھ|arm
+hip-front|Front of the hip|کولہے کا اگلا حصہ|leg
+gluteal|Buttock|سرین|leg
+hip-deep|Deep hip|کولہے کے گہرے عضلات|leg
+thigh-front|Front of the thigh|ران کا اگلا حصہ|leg
+thigh-inner|Inner thigh|ران کا اندرونی حصہ|leg
+thigh-back|Hamstrings|ران کا پچھلا حصہ|leg
+calf|Calf|پنڈلی|leg
+shin|Shin and outer leg|پنڈلی کا اگلا اور بیرونی حصہ|leg
+foot|Foot|پاؤں|leg

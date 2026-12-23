@@ -1,0 +1,1 @@
+import type { Metadata } from 'next'; import { SignIn } from '@/components/AuthForms'; export const metadata: Metadata = { title: 'Sign in' }; export default async function Page({ searchParams }: { searchParams: Promise<{ reset?: string }> }) { return <SignIn reset={(await searchParams).reset === '1'} />; }

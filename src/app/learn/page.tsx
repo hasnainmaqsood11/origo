@@ -1,0 +1,1 @@
+import type { Metadata } from 'next'; import { LessonIndex } from '@/components/Study'; import { Footer } from '@/components/Shell'; export const metadata: Metadata = { title: 'Lessons' }; export default function Page() { return <><LessonIndex /><Footer /></>; }

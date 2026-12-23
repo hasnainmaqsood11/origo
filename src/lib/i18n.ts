@@ -1,0 +1,10 @@
+export type Lang = 'en' | 'ur';
+/** English text is the key. Anatomical terms stay in English/Latin, as they are taught. */
+export const UR: Record<string, string> = {
+  'Body': 'جسم', 'Lessons': 'اسباق', 'Quiz': 'کوئز', 'Review': 'دہرائی', 'Sign in': 'سائن اِن', 'Account': 'اکاؤنٹ', 'All muscles': 'تمام عضلات',
+  'Open the body': 'جسم کھولیں', 'Take a quiz': 'کوئز دیں', 'Search a muscle, nerve or movement': 'عضلہ، عصب یا حرکت تلاش کریں', 'Nothing matches': 'کچھ نہیں ملا', 'Try a shorter word, a nerve or a movement.': 'چھوٹا لفظ، عصب یا حرکت لکھ کر دیکھیں۔',
+  'What it does': 'یہ کیا کرتا ہے', 'Origin': 'آغاز', 'Insertion': 'اختتام', 'Nerve': 'عصب', 'Blood supply': 'خون کی فراہمی', 'In the clinic': 'طبی اہمیت', 'Works with': 'ساتھ کام کرنے والے', 'Works against': 'مخالف عضلات', 'Exercises': 'ورزشیں',
+  'Contract': 'سکیڑیں', 'Stop': 'روکیں', 'Alone': 'صرف یہ', 'Hide': 'چھپائیں', 'Show attachments': 'جوڑ دکھائیں', 'Hide attachments': 'جوڑ چھپائیں', 'Hear it': 'تلفظ سنیں', 'Add to review': 'دہرائی میں شامل کریں', 'In your review': 'دہرائی میں شامل ہے', 'Show everything': 'سب دکھائیں', 'Spread apart': 'الگ الگ کریں', 'Surface': 'بیرونی', 'Middle': 'درمیانی', 'Deep': 'گہری', 'Bones': 'ہڈیاں', 'Front': 'سامنے', 'Back': 'پیچھے', 'Left': 'بائیں', 'Right': 'دائیں', 'Reset': 'شروع سے',
+  'Start quiz': 'کوئز شروع کریں', 'Next': 'آگے', 'See your score': 'نتیجہ دیکھیں', 'Try again': 'دوبارہ کوشش کریں', 'Correct': 'درست', 'Not this one': 'یہ نہیں', 'Whole body': 'پورا جسم', 'Questions': 'سوالات', 'Part of the body': 'جسم کا حصہ', 'Which muscles': 'کون سے عضلات', 'Surface and middle': 'بیرونی اور درمیانی', 'Include deep ones': 'گہرے بھی شامل کریں', 'New quiz': 'نیا کوئز', 'Muscles to look at again': 'یہ عضلات دوبارہ دیکھیں',
+  'Show answer': 'جواب دکھائیں', 'Forgot': 'بھول گیا', 'Hard': 'مشکل', 'Good': 'ٹھیک', 'Easy': 'آسان', 'Start lesson': 'سبق شروع کریں', 'Previous': 'پیچھے', 'Check yourself': 'خود کو پرکھیں', 'Done': 'مکمل', 'day streak': 'دن مسلسل', 'due today': 'آج دہرانے ہیں', 'known well': 'اچھی طرح یاد', 'Read': 'پڑھیں',
+};

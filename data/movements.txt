@@ -1,0 +1,95 @@
+# id|English|Urdu|opposite|exercise
+brow-up|raising the eyebrows|بھنویں اٹھانا|brow-down|Raise both eyebrows and hold for five seconds
+brow-down|frowning|تیوری چڑھانا|brow-up|Frown, hold, then relax fully
+scalp|moving the scalp|سر کی کھال ہلانا||
+eye-close|closing the eyelids|پلکیں بند کرنا|eye-open|Close the eyes gently, then tightly
+eye-open|opening the upper eyelid|اوپری پلک اٹھانا|eye-close|Open the eyes wide and hold
+nose|moving the nostrils|نتھنے ہلانا||Flare the nostrils
+lip-up|raising the upper lip|اوپری ہونٹ اٹھانا|lip-down|Show the upper teeth
+lip-down|lowering the lip and mouth corners|ہونٹ نیچے کرنا|lip-up|Show the lower teeth
+smile|pulling up the corners of the mouth|مسکرانا|lip-down|Smile widely and hold
+cheek|pressing the cheek against the teeth|گال کو دانتوں سے لگانا||Puff the cheeks and hold the air
+lip-close|closing the lips|ہونٹ بند کرنا||Purse the lips
+ja-close|closing the jaw|جبڑا بند کرنا|ja-open|Close the jaw gently against light finger resistance
+ja-open|opening the jaw|جبڑا کھولنا|ja-close|Open the mouth slowly against light finger resistance
+ja-pro|pushing the jaw forwards|جبڑا آگے کرنا||Slide the lower jaw forwards
+ja-side|moving the jaw sideways|جبڑا دائیں بائیں کرنا||Move the lower jaw from side to side
+ey-up|looking up|اوپر دیکھنا|ey-down|Follow a finger upwards
+ey-down|looking down|نیچے دیکھنا|ey-up|Follow a finger downwards
+ey-in|turning the eye inwards|آنکھ کو اندر کی طرف گھمانا|ey-out|Follow a pencil towards the nose
+ey-out|turning the eye outwards|آنکھ کو باہر کی طرف گھمانا|ey-in|Follow a finger to the side
+ey-tin|rotating the top of the eye inwards|آنکھ کو اندر کی طرف بل دینا|ey-tout|
+ey-tout|rotating the top of the eye outwards|آنکھ کو باہر کی طرف بل دینا|ey-tin|
+tongue-out|sticking out the tongue|زبان باہر نکالنا|tongue-down|Push the tongue against a spoon
+tongue-down|pulling the tongue down|زبان نیچے کرنا|tongue-out|
+phar-lift|lifting the throat to swallow|نگلتے وقت حلق اٹھانا||Swallow hard
+phar-squeeze|squeezing the throat to swallow|نگلنے کے لیے حلق سکیڑنا||Swallow hard
+hy-up|raising the hyoid|ہائیڈ ہڈی اٹھانا|hy-down|Swallow, holding the throat lifted
+hy-down|lowering the hyoid|ہائیڈ ہڈی نیچے کرنا|hy-up|
+vo-tense|tightening the vocal folds|آواز کے پردے کسنا|vo-relax|Glide the voice from low to high
+vo-relax|relaxing the vocal folds|آواز کے پردے ڈھیلے کرنا|vo-tense|Glide the voice from high to low
+vo-open|opening the vocal folds|آواز کے پردے کھولنا|vo-close|Take a quick breath in
+vo-close|closing the vocal folds|آواز کے پردے بند کرنا|vo-open|Hum gently
+nk-flex|bending the neck forwards|گردن آگے جھکانا|nk-ext|Chin tuck
+nk-ext|extending the neck|گردن پیچھے کرنا|nk-flex|Press the head back into your hands
+nk-lat|bending the neck sideways|گردن ایک طرف جھکانا||Press the side of the head into your hand
+nk-rot|turning the head|سر گھمانا||Slow head turns
+sc-elev|raising the shoulder blade|کندھے کی ہڈی اٹھانا|sc-dep|Shoulder shrug
+sc-dep|lowering the shoulder blade|کندھے کی ہڈی نیچے کرنا|sc-elev|Straight-arm dip
+sc-ret|pulling the shoulder blades together|کندھوں کی ہڈیاں قریب لانا|sc-pro|Seated row
+sc-pro|pulling the shoulder blade forwards|کندھے کی ہڈی آگے لانا|sc-ret|Push-up plus
+sc-up|turning the shoulder blade upwards|کندھے کی ہڈی اوپر گھمانا|sc-down|Overhead press
+sc-down|turning the shoulder blade downwards|کندھے کی ہڈی نیچے گھمانا|sc-up|Lat pull-down
+sh-abd|lifting the arm sideways|بازو پہلو سے اٹھانا|sh-add|Lateral raise
+sh-add|bringing the arm to the body|بازو جسم کے قریب لانا|sh-abd|Cable crossover
+sh-flex|lifting the arm forwards|بازو آگے اٹھانا|sh-ext|Front raise
+sh-ext|pulling the arm back|بازو پیچھے لے جانا|sh-flex|Straight-arm pull-down
+sh-ir|turning the arm inwards|بازو اندر گھمانا|sh-er|Internal rotation with a band
+sh-er|turning the arm outwards|بازو باہر گھمانا|sh-ir|External rotation with a band
+sh-stab|steadying the shoulder joint|کندھے کے جوڑ کو سنبھالنا||Scaption raise with a light weight
+el-flex|bending the elbow|کہنی موڑنا|el-ext|Dumbbell curl
+el-ext|straightening the elbow|کہنی سیدھی کرنا|el-flex|Triceps press-down
+fa-pro|turning the palm down|ہتھیلی نیچے کرنا|fa-sup|Hammer rotation, palm down
+fa-sup|turning the palm up|ہتھیلی اوپر کرنا|fa-pro|Hammer rotation, palm up
+wr-flex|bending the wrist|کلائی موڑنا|wr-ext|Wrist curl
+wr-ext|extending the wrist|کلائی پیچھے کرنا|wr-flex|Reverse wrist curl
+wr-rad|tilting the wrist to the thumb side|کلائی انگوٹھے کی طرف جھکانا|wr-uln|Hammer tilt towards the thumb
+wr-uln|tilting the wrist to the little finger side|کلائی چھوٹی انگلی کی طرف جھکانا|wr-rad|Hammer tilt towards the little finger
+fi-flex|bending the fingers|انگلیاں موڑنا|fi-ext|Grip a soft ball
+fi-ext|straightening the fingers|انگلیاں سیدھی کرنا|fi-flex|Open the fingers against a rubber band
+fi-mcp|bending the knuckles with straight fingers|انگلیاں سیدھی رکھ کر جوڑ موڑنا||Tabletop hand position
+fi-abd|spreading the fingers|انگلیاں پھیلانا|fi-add|Spread the fingers against a rubber band
+fi-add|bringing the fingers together|انگلیاں ملانا|fi-abd|Hold paper between the fingers
+fi-opp|cupping the little finger across the palm|چھوٹی انگلی انگوٹھے کی طرف لانا||Touch the thumb to the little finger
+th-flex|bending the thumb|انگوٹھا موڑنا|th-ext|Bend the thumb across the palm
+th-ext|straightening the thumb|انگوٹھا سیدھا کرنا|th-flex|Thumbs-up against a rubber band
+th-abd|lifting the thumb from the palm|انگوٹھا ہتھیلی سے دور کرنا|th-add|Lift the thumb against a rubber band
+th-add|pulling the thumb to the palm|انگوٹھا ہتھیلی سے لگانا|th-abd|Key pinch
+th-opp|bringing the thumb to the fingertips|انگوٹھا انگلیوں سے ملانا||Touch the thumb to each fingertip
+br-in|breathing in|سانس اندر لینا|br-out|Slow deep breathing
+br-out|breathing out with force|زور سے سانس باہر نکالنا|br-in|Blow out through pursed lips
+tr-flex|bending the trunk forwards|دھڑ آگے جھکانا|tr-ext|Curl-up
+tr-ext|straightening the back|کمر سیدھی کرنا|tr-flex|Bird dog
+tr-lat|bending the trunk sideways|دھڑ ایک طرف جھکانا||Side plank
+tr-rot|twisting the trunk|دھڑ گھمانا||Cable woodchop
+abd-press|pressing in the abdomen|پیٹ اندر دبانا||Plank
+pf-lift|lifting the pelvic floor|پیڑو کا فرش اٹھانا||Pelvic floor squeeze (Kegel)
+sphincter|closing the anus|مقعد بند کرنا||Pelvic floor squeeze (Kegel)
+hi-flex|lifting the thigh|ران اوپر اٹھانا|hi-ext|Standing knee raise
+hi-ext|pushing the thigh back|ران پیچھے لے جانا|hi-flex|Hip bridge
+hi-abd|moving the thigh outwards|ران باہر لے جانا|hi-add|Side-lying leg raise
+hi-add|bringing the thigh inwards|ران اندر لانا|hi-abd|Squeeze a ball between the knees
+hi-ir|turning the thigh inwards|ران اندر گھمانا|hi-er|Seated hip internal rotation
+hi-er|turning the thigh outwards|ران باہر گھمانا|hi-ir|Clamshell
+kn-ext|straightening the knee|گھٹنا سیدھا کرنا|kn-flex|Squat
+kn-flex|bending the knee|گھٹنا موڑنا|kn-ext|Leg curl
+kn-ir|unlocking the straight knee|سیدھا گھٹنا کھولنا||Seated shin rotation
+an-df|lifting the foot|پاؤں اوپر اٹھانا|an-pf|Toe raise against a band
+an-pf|pointing the foot down|پاؤں نیچے کرنا|an-df|Calf raise
+an-inv|turning the sole inwards|تلوا اندر کی طرف کرنا|an-ev|Ankle inversion with a band
+an-ev|turning the sole outwards|تلوا باہر کی طرف کرنا|an-inv|Ankle eversion with a band
+to-flex|curling the toes|پاؤں کی انگلیاں موڑنا|to-ext|Towel scrunch
+to-ext|lifting the toes|پاؤں کی انگلیاں اٹھانا|to-flex|Lift the toes and keep the heel down
+to-abd|spreading the toes|پاؤں کی انگلیاں پھیلانا|to-add|Spread the toes
+to-add|bringing the toes together|پاؤں کی انگلیاں ملانا|to-abd|Squeeze a toe spacer
+arch|supporting the arch of the foot|پاؤں کی محراب سنبھالنا||Short foot exercise

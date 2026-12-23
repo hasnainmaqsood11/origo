@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function NotFound() { return <main id="main" className="page"><h1>There is no page here</h1><p>The address may be mistyped, or the page has moved.</p><p className="tools"><Link className="btn ink" href="/explore">Open the body</Link><Link className="btn" href="/muscles">All muscles</Link></p></main>; }

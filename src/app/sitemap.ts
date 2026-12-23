@@ -1,0 +1,2 @@
+import type { MetadataRoute } from 'next'; import { muscles } from '@/lib/content'; import { lessons } from '@/lib/study'; import { SITE } from '@/lib/site';
+export default function sitemap(): MetadataRoute.Sitemap { return ['', '/explore', '/learn', '/quiz', '/muscles', '/about', '/privacy', '/terms', ...muscles.map(m => `/muscles/${m.id}`), ...lessons.map(l => `/learn/${l.id}`)].map(p => ({ url: SITE.url + p })); }
